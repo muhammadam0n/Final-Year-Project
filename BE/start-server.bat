@@ -1,0 +1,9 @@
+@echo off
+echo Stopping any existing Node.js processes...
+taskkill /IM node.exe /F 2>nul
+
+echo Waiting for processes to terminate...
+timeout /t 2 /nobreak >nul
+
+echo Starting the server...
+npm start
